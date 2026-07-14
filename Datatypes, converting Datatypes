@@ -13,3 +13,4 @@ console.log(typeof undefined);
 console.log(typeof accountID)
 let accountidinnumber =Number(accountID)
 console.log(typeof accountidinnumber)
+// converting "333md" to number will be NaN datatype
