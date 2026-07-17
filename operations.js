@@ -17,3 +17,20 @@ console.log("2"+1+2) // ans 212
   //Comparisons
   // >, <, >=, <=, ==, ===(strict equality,no compromise on datatype ), !=(not equal), !==(strict not equal)
   // undefined never equals to other datatypes
+  // pritimitive datatypes  Number, string, boolean, null, undefinied, bigint, undefined, symbol.
+const bignumber = 34092734029572038769692387389
+const id = Symbol("123")
+const otherid = Symbol("123")
+console.log(id === otherid)
+console.log(id == otherid)
+console.log(typeof id)
+console.log(typeof bignumber)
+ // non primitive datatypes or reference datatype
+ // array,object,function
+ const arr =["2","2","5"]
+
+ //function(){}
+ let myfun = function() {
+   console.log("here is funtion");
+ }
+ 
